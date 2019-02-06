@@ -1,0 +1,6 @@
+The ways we segment time.
+
+* **Research track** – reading articles and experimenting, being documented by its research trail and various literal code fragments; backed by a GH repository.
+* **Deliverable track** – building up a deliverable incrementally, which can be discovered by its result, source code and documentation; backed by a GH repository.
+* **Ideation** – Upfront effort of gathering ideas, wishes & intentions for research and/or deliverable tracks; sharing those ideas and synthetizing them among participations.
+* **Performance & Showcase** – presenting ideas, research or deliverables; can be called anytime.
