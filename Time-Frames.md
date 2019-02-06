@@ -5,4 +5,5 @@ The ways we segment time.
 * **Ideation** – Upfront effort of gathering ideas, wishes & intentions for research and/or deliverable tracks; sharing those ideas and synthetizing them among participations.
 * **Performance & Showcase** – presenting ideas, research or deliverables; can be called anytime.
 * **Random exploration**
-* **Fun times**
+* **Practice for fun**
+* **Walk**
