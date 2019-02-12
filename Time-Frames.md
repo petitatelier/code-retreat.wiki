@@ -1,4 +1,6 @@
-The ways we segment time.
+The ways we segment time in our retreat.
+
+## Core
 
 * **Research track** – reading articles and experimenting, being documented by its research trail and various literal code fragments; backed by a GH repository.
 * **Deliverable track** – building up a deliverable incrementally, which can be discovered by its result, source code and documentation; backed by a GH repository.
@@ -7,3 +9,8 @@ The ways we segment time.
 * **Random exploration**
 * **Practice for fun**
 * **Walk**
+
+## Supporting
+
+* **Organization** Preparing the retreat, renting a place, travels, cleaning, shopping, cooking.
+* **Story telling** Synthetize research tracks, deliverable tracks, ideation & dreaming, performance & showcase, …
