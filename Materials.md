@@ -25,7 +25,7 @@
 
 ## `when` Chalet
 
-- [ ] Echarpe + gants
+- [ ] Echarpe + gants
 - [ ] Lunettes soleil + crème solaire
 - [ ] Raquettes à neige + chaussures marche
 - [ ] Draps & housses duvet/oreiller
