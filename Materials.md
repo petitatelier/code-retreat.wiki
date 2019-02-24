@@ -25,6 +25,8 @@
 
 ## `when` Chalet
 
+- [ ] Echarpe + gants
+- [ ] Lunettes soleil + crème solaire
 - [ ] Raquettes à neige + chaussures marche
 - [ ] Draps & housses duvet/oreiller
 - [ ] Chaînes neige
@@ -33,7 +35,7 @@
 ## `when` Caju
 
 - [ ] Passeport
-- [ ] Linges
-- [ ] Ecuelles eau/nourriture
-- [ ] Croquettes & Lactibiane
+- [ ] Linges + grand foulard (siège voiture/canapé)
+- [ ] Ecuelles eau et nourriture
+- [ ] Croquettes
 - [ ] En hiver: spray coussinets + ciseaux arrondis
